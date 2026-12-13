@@ -12,3 +12,4 @@ venv/
 
 # Raw / large data files
 data/raw/
+data/processed/
