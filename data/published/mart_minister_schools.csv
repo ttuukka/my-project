@@ -1,0 +1,779 @@
+school,minister_count,total_mp_count,minister_share_pct
+Helsingin yliopisto,58,196,29.6
+Tampereen yliopisto,13,63,20.6
+Turun yliopisto,13,39,33.3
+Jyväskylän yliopisto,9,37,24.3
+Åbo Akademi,8,12,66.7
+Oulun yliopisto,6,24,25.0
+Helsingin kauppakorkeakoulu,6,20,30.0
+Teknillinen korkeakoulu,6,20,30.0
+Lapin yliopisto,6,19,31.6
+Svenska handelshögskolan,5,8,62.5
+Yhteiskunnallinen korkeakoulu,4,20,20.0
+Alkio-opisto,3,8,37.5
+Kulutusosuuskuntien keskusliiton osuuskauppakoulu,3,7,42.9
+Joensuun yliopisto,3,6,50.0
+Suomen nuoriso-opisto,3,5,60.0
+Sortavalan seminaari,2,20,10.0
+Oulun lyseo,2,6,33.3
+USA,2,5,40.0
+Töölön yhteiskoulu,2,4,50.0
+Sotakorkeakoulu,2,4,50.0
+Turun kauppakorkeakoulu,2,4,50.0
+"Columbia University, New York",2,3,66.7
+Oulun seudun ammattikorkeakolu,2,3,66.7
+Maanpuolustuskorkeakoulu,1,10,10.0
+Markkinointi-instituutti,1,10,10.0
+Vaasan yliopisto,1,8,12.5
+SITRA,1,8,12.5
+Kuopion yliopisto,1,7,14.3
+Poliisiammattikorkeakoulu,1,6,16.7
+Kadettikoulu,1,6,16.7
+Neuvostoliitto,1,6,16.7
+Itä-Suomen yliopisto,1,4,25.0
+Porin kauppaoppilaitos,1,4,25.0
+Kouvolan lyseo,1,4,25.0
+Ammattienedistämislaitos,1,4,25.0
+Lahden kauppaoppilaitos,1,4,25.0
+Sos.dem. puolueopisto,1,4,25.0
+Maalaiskuntien liitto,1,3,33.3
+Tampereen teknillinen opisto,1,3,33.3
+Helsingin teknillinen korkeakoulu,1,3,33.3
+Teatterikorkeakoulu,1,3,33.3
+Högre svenska lantbruksläroverket i Åbo,1,3,33.3
+Porin Lyseo,1,3,33.3
+Kuopion sairaanhoito-oppilaitos,1,2,50.0
+Tampereen kauppakamari,1,2,50.0
+Raahen seminaari,1,2,50.0
+Porvoon tuomiokapituli,1,2,50.0
+Seinäjoen sairaanhoito-oppilaitos,1,2,50.0
+Gymnasiet Lärkan,1,2,50.0
+Kuopio,1,2,50.0
+Vaasan kauppaoppilaitos,1,2,50.0
+Helsingin normaalilyseo,1,2,50.0
+"Kastellin lukio, Oulu",1,2,50.0
+Käpylän iltaoppikoulu,1,2,50.0
+Työväen akatemia,1,2,50.0
+Hämeenlinnan yhteiskoulu,1,2,50.0
+London School of Economics,1,2,50.0
+Puolustusvoimat,1,2,50.0
+Oulun ammattikorkeakoulu,1,2,50.0
+Lauttakylän lukio,1,2,50.0
+Kuopion yhteiskoulu,1,2,50.0
+Oxford,1,2,50.0
+Nykarleby seminarium,1,1,100.0
+Lundin yliopisto,1,1,100.0
+Puolangan lukio,1,1,100.0
+Oulun ammatillinen opettajakorkeakoulu,1,1,100.0
+Stadia,1,1,100.0
+Jyväskylän Voionmaan urheilulukio,1,1,100.0
+Kymin teollisuusoppilaitos,1,1,100.0
+Mainland Highschool Daytona Beach Florida USA,1,1,100.0
+Porin kauppaopisto,1,1,100.0
+Pirkkalan yhteislukio,1,1,100.0
+Säkylän seudun lukio,1,1,100.0
+"National Leather Sellers' College, London",1,1,100.0
+Lepaan puutarhaopisto,1,1,100.0
+Mäntän yhteiskoulu,1,1,100.0
+Hallinnon kehittämiskeskus,1,1,100.0
+Teknillinen korkeakoulu nyk. Aalto-yliopisto,1,1,100.0
+"Holly Royde -opisto, Manchester, Englanti",1,1,100.0
+Nya svenska samskolan,1,1,100.0
+Jyväskylän aikuiskoulutuskeskus,1,1,100.0
+Kemin yhteiskoulu,1,1,100.0
+Lapin ammattikorkeakoulu,1,1,100.0
+Sammon lukio,1,1,100.0
+"Lundin yliopisto, Teknillinen Korkeakoulu",1,1,100.0
+Arkistolaitos,1,1,100.0
+Kiel,1,1,100.0
+Saarijärven Lukio,1,1,100.0
+Järvenpään seurakuntaopisto,1,1,100.0
+Kemian laborantin peruslinja,1,1,100.0
+Realilukio,1,1,100.0
+Suomussalmen lukio,1,1,100.0
+Oriveden kansankorkeakoulu,1,1,100.0
+"E-instituutti, Lahden työväenopisto, Työväen sivistysliitto",1,1,100.0
+"York University, Kanada",1,1,100.0
+"Pitkäniemen keskusmielisairaala, Nokia",1,1,100.0
+Merikosken lukio,1,1,100.0
+Kokemäen yhteiskoulu,1,1,100.0
+Furman University Etelä-Carolina USA,1,1,100.0
+Porin suomalainen yhteiskoulu,1,1,100.0
+Valtion askarteluohjaajaopisto,1,1,100.0
+Kurikan yhteiskoulu,1,1,100.0
+(Saksan liittotasavalta),1,1,100.0
+"Law School, University of Pennsylvania",1,1,100.0
+Etelä-Satakunnan kauppaoppilaitos,1,1,100.0
+Lenin-koulu,1,1,100.0
+Västra Nylands folkhögskolan,1,1,100.0
+Oulun normaalikoulu,1,1,100.0
+Hämeenlinnan kauppaoppilaitos,1,1,100.0
+Kööpenhaminan Kauppakorkeakoulu,1,1,100.0
+K-instituutti,1,1,100.0
+Kuortaneen urheiluopisto,1,1,100.0
+Vammalan yhteislyseo,1,1,100.0
+Svenska handelshögskolan i Helsingfors,1,1,100.0
+Hämeenlinnan tyttölyseo,1,1,100.0
+Svenska privata läroverket för flickor,1,1,100.0
+Stockholms Universitet,1,1,100.0
+"Dartmouth College, USA",1,1,100.0
+Kotkan ammatillinen oppilaitos,1,1,100.0
+Alahärmän lukio,1,1,100.0
+Joutsan yhteiskoulu,1,1,100.0
+Tampereen teknillinen korkeakoulu nyk. Tampereen yliopisto,1,1,100.0
+"Keski-Pohjanmaan maamieskoulu, Kannus",1,1,100.0
+Pietarsaaren yhteiskoulu,1,1,100.0
+"Pohjoismaat, Keski-Eurooppa, Neuvostoliitto, Yhdysvallat ja Brasilia",1,1,100.0
+"Pietarsaaren tuomiokunta, Vaasan hovioikeus",1,1,100.0
+Rehtori-instituutti,1,1,100.0
+Kaarinan lukio,1,1,100.0
+Rauman lukio,1,1,100.0
+Hämeenkylän lukio,1,1,100.0
+Alppilan lukio,1,1,100.0
+Jyväskylän tyttölyseo,1,1,100.0
+Muurolan lukio,1,1,100.0
+Lahnuksen yhteiskoulu,1,1,100.0
+Lapinlahden lukio,1,1,100.0
+Savonlinnan Taidelukio,1,1,100.0
+Kouvolan Lyseon lukio,1,1,100.0
+Turun kesäyliopisto,1,1,100.0
+"College of Europe, Brugge",1,1,100.0
+Kouvolan kauppaoppilaitos,1,1,100.0
+Kemin terveydenhuolto-oppilaitos,1,1,100.0
+Prosessiteollisuuden peruslinja,1,1,100.0
+Kööpenhaminan polyteknillinen opisto,1,1,100.0
+Ulvilan lukio,1,1,100.0
+Oulu University of Applied sciences,1,1,100.0
+Etelä-Karjalan ammattikoulu,1,1,100.0
+Mustialan maatalousopisto,1,1,100.0
+Tampereen kauppaoppilaitos,1,1,100.0
+"Pohjois-Pohjanmaan keskusammattikoulu, iltalinja",1,1,100.0
+Ekenäs Gymnasium,1,1,100.0
+Hyvinkään Terveydenhuolto-oppilaitos,1,1,100.0
+Nahasta oy,1,1,100.0
+Valtionhallinnon kehittämiskeskus,1,1,100.0
+Helsingin ylioppilasseminaari,1,1,100.0
+Helsingin Suomalainen Yhteiskoulu,1,1,100.0
+Rovaniemen yhteiskoulu,1,1,100.0
+Lahden sairaanhoito-oppilaitos,1,1,100.0
+Alnarpin oppilaitos Ruotsissa,1,1,100.0
+Hyvinkään pienviljelysneuvojaopisto,1,1,100.0
+Västankvarn kreatursskötarskola,1,1,100.0
+Kannuksen yhteiskoulu,1,1,100.0
+Proff Flyers Oy,1,1,100.0
+"Pirkanmaan sairaanhoito-oppilaitos, Tampere",1,1,100.0
+Jyväskylän yliopiston täydennyskoulutuskeskus,1,1,100.0
+Kuhmon yhteislukio,1,1,100.0
+"Westdeutsche Gerberschule, Reutlingen",1,1,100.0
+Reisjärven kristillinen kansanopisto,1,1,100.0
+Pirkanmaan terveydenhuolto-oppilaitos,1,1,100.0
+Vakuutusalan koulutuskeskus,1,1,100.0
+Sorbonnen yliopisto Pariisi,1,1,100.0
+Pirkanmaan ammattikorkeakoulu PIRAMK,1,1,100.0
+Kotka,1,1,100.0
+Tanska,1,1,100.0
+Kaitaan lukio,1,1,100.0
+Jokioisten maamieskoulu,1,1,100.0
+Pargas svenska gymnasium,1,1,100.0
+Sortavala,1,1,100.0
+"Holland Business School, Amsterdam",1,1,100.0
+Edupoli,1,1,100.0
+Pienyrityskeskus,1,1,100.0
+Vasa övningsskolas Gymnasium,1,1,100.0
+Oulun sairaanhoito-oppilaitos,1,1,100.0
+Jakobstads samlyceum,1,1,100.0
+Pietarin yliopistossa,1,1,100.0
+Tyrvään yhteiskoulu,1,1,100.0
+Åggelby svenska samskola,1,1,100.0
+Västankvarn jordbruksskola,1,1,100.0
+Handelshögskolan vid Åbo Akademi,1,1,100.0
+"TTY, TTKK",1,1,100.0
+Helsingin yhteiskoulu,1,1,100.0
+University of Wolverhampton,1,1,100.0
+Kouvolan tyttölyseo,1,1,100.0
+Helsinki School of Economics,1,1,100.0
+Lahden terveydenhuolto-oppilaitos,1,1,100.0
+Härmän lukio,1,1,100.0
+Keravan lukio,1,1,100.0
+"Putaan lukio, Tornio",1,1,100.0
+Katariinan lukio,1,1,100.0
+"University College London, School of Slavonic and East European Studies",1,1,100.0
+Suomen Asianajajaliitto,1,1,100.0
+Helsingin normaalilyseon lukio,1,1,100.0
+Mäkelänrinteen iltalukio,1,1,100.0
+Munkkivuoren yhteiskoulu,1,1,100.0
+Brunel University Lontoo,1,1,100.0
+"Teknillinen korkeakoulu, maanmittausosasto",1,1,100.0
+Jyväskylän seminaari,0,38,0.0
+"Lännen vähemmistökansallisuuksien yliopisto, Leningrad",0,10,0.0
+Kajaanin seminaari,0,9,0.0
+Uudenkaarlepyyn seminaari,0,8,0.0
+Rauman seminaari,0,7,0.0
+Poliisikoulu,0,6,0.0
+Helsingin sairaanhoito-opisto,0,5,0.0
+Tampere,0,5,0.0
+Moskova,0,5,0.0
+Tukholma,0,5,0.0
+Poliisiopisto,0,4,0.0
+Jyväskylän kasvatusopillinen korkeakoulu,0,4,0.0
+Helsingin opettajakorkeakoulu,0,4,0.0
+Helsingin suomalainen jatko-opisto,0,3,0.0
+Lahden ammattikorkeakoulu,0,3,0.0
+Joensuun kauppaoppilaitos,0,3,0.0
+Valtionrautatiet,0,3,0.0
+Suomen liikemiesten kauppaopisto,0,3,0.0
+Verkon valmistava seminaari,0,3,0.0
+Turku,0,3,0.0
+Turun terveydenhoito-oppilaitos,0,3,0.0
+Uppsalan yliopisto,0,3,0.0
+Heinolan seminaari,0,3,0.0
+Haapaveden yhteiskoulu,0,3,0.0
+Turun tyttölyseo,0,3,0.0
+Humanistinen ammattikorkeakoulu,0,3,0.0
+yksityisesti,0,3,0.0
+Johtamistaidon Opisto JTO,0,3,0.0
+Petroskoi,0,3,0.0
+Turun suomalainen yhteiskoulu,0,3,0.0
+Rovaniemen kauppaoppilaitos,0,2,0.0
+Valtion koulutuskeskus,0,2,0.0
+Kauhavan yhteiskoulu,0,2,0.0
+tuomiokapituli,0,2,0.0
+Ilmajoen maatalousoppilaitos,0,2,0.0
+Helsingin ammattikorkeakoulu Stadia,0,2,0.0
+Turun opettajakorkeakoulu,0,2,0.0
+Kansanvalistusseura,0,2,0.0
+Lahden yhteiskoulu,0,2,0.0
+Kööpenhamina,0,2,0.0
+Jyväskylän ammattikorkeakoulu,0,2,0.0
+Tammisaaren seminaari,0,2,0.0
+"Oulun yliopisto, Kajaanin opettajankoulutusyksikkö",0,2,0.0
+Kajaanin kauppaoppilaitos,0,2,0.0
+Stanford University,0,2,0.0
+Evijärven lukio,0,2,0.0
+Helsingin Yliopisto,0,2,0.0
+Tampereen normaalilyseo,0,2,0.0
+Järvenpään yhteiskoulu,0,2,0.0
+Vaasan teknillinen oppilaitos,0,2,0.0
+Tampereen ammattikorkeakoulu,0,2,0.0
+Tampereen teknillinen yliopisto,0,2,0.0
+Lahden tyttölyseo,0,2,0.0
+Maatalousnormaalikoulu,0,2,0.0
+Savonlinnan opettajankoulutuslaitos,0,2,0.0
+Taideteollisuuskeskuskoulu,0,2,0.0
+Muonion lukio,0,2,0.0
+Kätilöopisto,0,2,0.0
+Liikkeenjohdon instituutti,0,2,0.0
+Lohjan yhteislyseon lukio,0,2,0.0
+Pajulahden urheiluopisto,0,2,0.0
+Kuusamon lukio,0,2,0.0
+Raahen lukio,0,2,0.0
+Pohjois-Tapiolan lukio,0,2,0.0
+Joensuun lyseon lukio,0,2,0.0
+Kemijärven seminaari,0,2,0.0
+Valtion poliisikoulu,0,2,0.0
+Hämeenlinnan lyseo,0,2,0.0
+"Kallion yhteiskoulu, Helsinki",0,2,0.0
+Pietari,0,2,0.0
+Salon kauppaoppilaitos,0,2,0.0
+Svenska folkakademin,0,2,0.0
+Kankaanpään lukio,0,2,0.0
+Tampereen tyttölyseo,0,2,0.0
+Keski-Suomen terveydenhoito-oppilaitos,0,2,0.0
+Mustiala,0,2,0.0
+Sodankylän lukio,0,2,0.0
+Hämeenlinnan seminaari,0,2,0.0
+Kankaanpään opisto,0,2,0.0
+Jokioisten maatalousoppilaitos,0,2,0.0
+Helsingin seudun kesäyliopisto,0,2,0.0
+"Georgetown University, Washington DC, USA",0,2,0.0
+Jyväskylän ammatillinen opettajakorkeakoulu,0,2,0.0
+Bostonin yliopisto,0,2,0.0
+Valkeakosken yhteiskoulu,0,1,0.0
+"Kalevan yhteiskoulu, Tampere",0,1,0.0
+Itä-Suomen psykoterapiayhdistys,0,1,0.0
+"Orismalan maanviljelyskoulu, Isokyrö",0,1,0.0
+Hyvinkään-Riihimäen seudun Ammatillinen kurssikeskus,0,1,0.0
+Tapiolan iltalukio,0,1,0.0
+Tampereen oppilaitos,0,1,0.0
+Laurea AMK,0,1,0.0
+Outokumpu/Mikkeli,0,1,0.0
+"Sairaanhoitajien jatko-opisto, pedagogis-hallinnollinen linja",0,1,0.0
+Ylivieskan yhteiskoulu,0,1,0.0
+City of London College,0,1,0.0
+"Kirkkopuiston lukio, Vaasa",0,1,0.0
+Joensuun metsä- ja puutalousopisto,0,1,0.0
+Kurikan lukio,0,1,0.0
+Savonlinnan ammattikoulu,0,1,0.0
+Vuoksenniskan lukio,0,1,0.0
+Maanpuolustusopisto,0,1,0.0
+Loviisan yhteislyseo,0,1,0.0
+Etelä-Karjalan karjatalouskoulu,0,1,0.0
+Kymin yhteiskoulu,0,1,0.0
+Teollisuuden ja kaupan kirjeopisto Tietomies,0,1,0.0
+Rautalammin lukio,0,1,0.0
+Yrkeshögskolan Novia,0,1,0.0
+Oulun kauppaoppilaitos,0,1,0.0
+Yrittäjyyden osaamiskeskus Mikkeli,0,1,0.0
+Ammattiopisto Lappia,0,1,0.0
+Kpedu,0,1,0.0
+Joensuun korkeakoulu,0,1,0.0
+"Georg-August Yliopisto, Göttingen, Saksan Liittotasavalta",0,1,0.0
+Osuuspankkiopisto,0,1,0.0
+Hämeen ammatillinen opettajakorkeakoulu,0,1,0.0
+Vaasan lääninhallitus,0,1,0.0
+Helsingin kaksoisyhteislyseo,0,1,0.0
+Rovaniemen teknillinen oppilaitos,0,1,0.0
+Kiukaisten lukio,0,1,0.0
+Strömbergin konepajakoulu,0,1,0.0
+Helsingin lastentarhanopettajaopisto,0,1,0.0
+Savonlinnan tuomiokapituli,0,1,0.0
+Yleisradion ammattiopisto,0,1,0.0
+Helsingin I Normaalikoulu,0,1,0.0
+Kiviniityn lukio,0,1,0.0
+Imatran ammattioppilaitos,0,1,0.0
+Urheilupuiston lukio,0,1,0.0
+Metropolia AMK,0,1,0.0
+"Speyerin hallintotieteellinen korkeakoulu, Saksan liittotasavalta",0,1,0.0
+"Kastellin liikuntapainotteinen lukio, Oulu",0,1,0.0
+Haapamäen lukio,0,1,0.0
+Käpylän musiikkiopisto,0,1,0.0
+Karkkilan yhteiskoulu,0,1,0.0
+"Harvard University, USA",0,1,0.0
+"Päällystöopisto, Lappeenranta ja Hämeen Rykmentti, Lahti",0,1,0.0
+Amerikan sos.dem. puolueopisto,0,1,0.0
+Veturimiesoppilaskoulu,0,1,0.0
+"Institutet för ledarskap, Ruotsi",0,1,0.0
+"Mülhausen, Manchester, Aachen",0,1,0.0
+Malmin kauppaoppilaitos,0,1,0.0
+Hudson High School Michigan,0,1,0.0
+Aronahteen lukio,0,1,0.0
+Porin sairaanhoito-oppilaitos,0,1,0.0
+Mäkelänrinteen lukio,0,1,0.0
+Aurajoen urheilulukio,0,1,0.0
+Reitkallin puutarhakoulu,0,1,0.0
+Porvoon yhteislyseo,0,1,0.0
+Helsingfors Svenska Sjukvårdsinstitut,0,1,0.0
+"Deutsche Schule, Helsinki",0,1,0.0
+Jyväskylän koulutuskeskus oy,0,1,0.0
+Naantalin yhteiskoulu,0,1,0.0
+Helsingin va. opettajakorkeakoulu,0,1,0.0
+Tampereen teknillinen korkeakoulu,0,1,0.0
+Siikaranta-opisto,0,1,0.0
+Leipzig,0,1,0.0
+Ylitornion kristillinen kansanopisto,0,1,0.0
+"Helsingin yliopisto, filosofinen tiedekunta, historiallis-kielitieteellinen osasto",0,1,0.0
+Mikkelin lyseon lukion iltalinja,0,1,0.0
+Turun tuomiokapituli,0,1,0.0
+"Tiirismaan lukio, Lahti",0,1,0.0
+Turun ja Jyväskylän yliopisto,0,1,0.0
+Practicum,0,1,0.0
+Rastor College,0,1,0.0
+"Siipikarjanhoitokoulu, Hämeenlinna",0,1,0.0
+Helsingin musiikkiopisto,0,1,0.0
+"Karolinska institutet, Tukholma",0,1,0.0
+Sirola-opisto,0,1,0.0
+Kirkon koulutuskeskus,0,1,0.0
+Paltamon yhteislyseo,0,1,0.0
+Jyväskylän normaalikoulu,0,1,0.0
+Lohjan lyseo,0,1,0.0
+Metropolian ammattikorkeakoulu,0,1,0.0
+"Minna Canthin lukio, Kuopio",0,1,0.0
+Vaasan Lyseon lukio,0,1,0.0
+Varsovan yliopisto,0,1,0.0
+UEF,0,1,0.0
+Kuusankosken yhteiskoulu,0,1,0.0
+Vasa svenska lyceum,0,1,0.0
+Yleisradio,0,1,0.0
+Helsingin yksityisluokat,0,1,0.0
+Saimaan ammattikorkeakoulu,0,1,0.0
+Lohjan lukio,0,1,0.0
+Voionmaan opisto,0,1,0.0
+"Marburgin yliopisto, Saksan liittotasavalta",0,1,0.0
+Saimaan yhteislyseo,0,1,0.0
+"yhteiskuntatieteiden instituutti, Neuvostoliitto",0,1,0.0
+Rauman lyseon lukio,0,1,0.0
+Tampereen ammattikoulu,0,1,0.0
+Sortavalan seminaaria,0,1,0.0
+Keski-Suomen kotitalousopettajaopisto,0,1,0.0
+Jokioisten yhteiskoulu,0,1,0.0
+"Missourin yliopisto, Graduate School",0,1,0.0
+Vantaan tuomiokunta,0,1,0.0
+Sussex University,0,1,0.0
+Espoon terveys- ja sosiaalialan oppilaitos ETSO,0,1,0.0
+"Amiedu, Helsinki",0,1,0.0
+Lapuan kauppaoppilaitos,0,1,0.0
+Kajaanin ammattikorkeakoulu,0,1,0.0
+(Norja),0,1,0.0
+New York,0,1,0.0
+"University of Illinois, USA",0,1,0.0
+Kuhmon ammattioppilaitos,0,1,0.0
+"Lenin-koulu, Moskova",0,1,0.0
+Suomen Metsäyhdistys,0,1,0.0
+Savukosken lukio,0,1,0.0
+Oxfordin yliopiston kansainvälisen politiikan laitos,0,1,0.0
+LUT-yliopisto,0,1,0.0
+Jämsän lukio,0,1,0.0
+Pieksämäen ammattikorkeakoulu,0,1,0.0
+Vääksyn Yhteiskoulu,0,1,0.0
+Jyväskylän lyseo,0,1,0.0
+Jyväskylän Normaalikoulun lukio,0,1,0.0
+Laajasalon lukio,0,1,0.0
+Viipurin teknillinen koulu,0,1,0.0
+Kirjeoppilaitos Tietomies,0,1,0.0
+Rauman lyseo,0,1,0.0
+Haaga-Helia ammattikorkeakoulu,0,1,0.0
+Hämeenlinnan ammatillinen opettajakorkeakoulu,0,1,0.0
+Turun teknillinen oppilaitos,0,1,0.0
+Yale University,0,1,0.0
+Ilmajoen maatalousopisto,0,1,0.0
+Kotkan Hoito- ja Palvelualojen Oppilaitos,0,1,0.0
+Saarijärven lukio,0,1,0.0
+Ålands sjömansskola,0,1,0.0
+"University of Wisconsin, USA",0,1,0.0
+King's College London,0,1,0.0
+Forssan teknillinen oppilaitos,0,1,0.0
+Pirkanmaan yhteiskoulu,0,1,0.0
+TALS Certificate Great Britain 2018,0,1,0.0
+Turun normaalikoulu,0,1,0.0
+"Karolinska Institutet, Ruotsi",0,1,0.0
+Kuopion sairaanhoitajakoulu,0,1,0.0
+Zürich,0,1,0.0
+Harvard,0,1,0.0
+Kotkan sahateollisuuskoulun metsäteknikko-osasto,0,1,0.0
+Hämeen ammattikorkeakoulu,0,1,0.0
+Turun tyttölyseo ja iltaoppikoulu,0,1,0.0
+Haagin kansainvälisen oikeuden akatemia,0,1,0.0
+TEAK,0,1,0.0
+"Suomi-synodi, USA",0,1,0.0
+Yksityinen kauppakoulu,0,1,0.0
+Turun ammattikorkeakoulu,0,1,0.0
+Tampereen Terveydenhuolto-oppilaitos,0,1,0.0
+Wärtsilän tekninen oppilaitos,0,1,0.0
+Helsingin konttoriopisto,0,1,0.0
+Ressun lukio,0,1,0.0
+Raahen porvari- ja kauppakoulu,0,1,0.0
+Helsingin hiippakunta,0,1,0.0
+Heinolan yhteislyseo,0,1,0.0
+Itä-Suomen seminaari,0,1,0.0
+Kansaneläkelaitos,0,1,0.0
+Etelä-Karjalan Ammattikorkeakoulu,0,1,0.0
+Helsingin kuvataidelukio,0,1,0.0
+Helsingin yliopistollinen keskussairaala,0,1,0.0
+Helsingin taideteollisuuskoulu,0,1,0.0
+Sibelius-akatemia,0,1,0.0
+Ernst-Moritz Arndtin yliopisto,0,1,0.0
+Lahden diakoniaopisto,0,1,0.0
+Kuopion korkeakoulu,0,1,0.0
+Alppilan yhteislyseo,0,1,0.0
+Valtion Palo-opisto,0,1,0.0
+"Southfield High School, USA",0,1,0.0
+"Savon ammatti- ja aikuisopisto, Muuruvesi",0,1,0.0
+Työteknillinen koulu,0,1,0.0
+Pohjois-Karjalan terveydenhuolto-oppilaitos,0,1,0.0
+Mannheimin yliopisto,0,1,0.0
+Oulun Lyseon lukio,0,1,0.0
+Kuopion Terveydenhuolto-oppilaitos,0,1,0.0
+Peltosalmen maaseutuopisto,0,1,0.0
+Ammattikoulujen Hämeenlinnan opettajaopisto,0,1,0.0
+Meads Schools of English for Foreign Students,0,1,0.0
+"Kominternin yhteiskunnallinen korkeakoulu, Moskova",0,1,0.0
+"École des Hautes Études Sociales, Pariisi",0,1,0.0
+Hankkija,0,1,0.0
+Kangasalan yhteiskoulu,0,1,0.0
+Karhulan lukio,0,1,0.0
+Valtion terveydenhoito-opisto,0,1,0.0
+"Åbo Akademi, valtiotieteellinen tiedekunta",0,1,0.0
+Oulun teknillinen koulu,0,1,0.0
+Lauttasaaren yhteiskoulu,0,1,0.0
+"yhteiskuntatieteiden Lenin-koulu, Neuvostoliitto",0,1,0.0
+Jyväskylän AMK + Pohjois-Karjalan AMK,0,1,0.0
+yksityisoppilas,0,1,0.0
+Lahden urheilujoukot,0,1,0.0
+Karelia AMK,0,1,0.0
+Pirkanmaan ammattikorkeakoulu,0,1,0.0
+Taistelukoulu,0,1,0.0
+Pioneerialiupseerikoulu,0,1,0.0
+Toijalan yhteiskoulu,0,1,0.0
+Kaarinan sosiaalialan oppilaitos,0,1,0.0
+"Clark's College, Lontoo",0,1,0.0
+Kielin yliopisto,0,1,0.0
+"Scuola di Guerra, Italia",0,1,0.0
+Lockstedtin leiri,0,1,0.0
+Tuusulan kunnallisopisto,0,1,0.0
+Ruotsi,0,1,0.0
+Aalto yliopisto,0,1,0.0
+"Cornell University, New York",0,1,0.0
+Rovaniemen tekninen ammattioppilaitos,0,1,0.0
+"Rovaniemen maalaiskunta, Leipeen kansakoulu, Nivavaaran kansalaiskoulu",0,1,0.0
+Juankosken lukio,0,1,0.0
+Kemin tyttölyseo,0,1,0.0
+Rovaniemen käsi- ja taideteollisuusoppilaitos,0,1,0.0
+Etu-Töölon Lukio,0,1,0.0
+Jenan yliopisto,0,1,0.0
+(Neuvostoliitto),0,1,0.0
+"Venäjä, Suomi ja USA",0,1,0.0
+TTKK,0,1,0.0
+(Itävalta),0,1,0.0
+Vaasan baptistiseminaari,0,1,0.0
+"Peräpohjolan opisto, Tornio",0,1,0.0
+Hämeenkyrön yhteiskoulu,0,1,0.0
+Kemin lukio,0,1,0.0
+Simonkylän lukio,0,1,0.0
+"Karjalan kommunistinen maatalouskorkeakoulu, Petroskoi",0,1,0.0
+Yrkesakademin i Österbotten,0,1,0.0
+Turun Yliopisto,0,1,0.0
+Pellervo-seura,0,1,0.0
+Keira Boys' High School,0,1,0.0
+Hausjärven yhteiskoulu,0,1,0.0
+Helia,0,1,0.0
+Tampereen sosiaalialan oppilaitos,0,1,0.0
+Suomalainen yhteiskoulu,0,1,0.0
+Tampereen klassillinen lyseo,0,1,0.0
+Pohjois-Savon ammattikorkeakoulu Savonia,0,1,0.0
+Salon terveydenhoito-oppilaitos,0,1,0.0
+Ålands lyceum,0,1,0.0
+Toppilan lukio,0,1,0.0
+Lahden lyseo,0,1,0.0
+Meri-Porin lukio,0,1,0.0
+Leikkuuakatemia,0,1,0.0
+Koulutuskeskus Salpaus,0,1,0.0
+Valtion Pelastuskoulu,0,1,0.0
+Joutsenon lukio,0,1,0.0
+Putaan lukio,0,1,0.0
+Uudenkaupungin reaalikoulu,0,1,0.0
+"Landbohøjskolen, Kööpenhamina",0,1,0.0
+Jyväskylän lastentarhaseminaari,0,1,0.0
+"Tuiran yhteiskoulu, Oulu",0,1,0.0
+Ilomantsin lukio,0,1,0.0
+Rovaniemen metsäopisto,0,1,0.0
+Työterveyslaitos,0,1,0.0
+Karjaan lukio,0,1,0.0
+Ovako oy / Imatran terästehtaan ammattikoulu,0,1,0.0
+Yle-opisto yhteistyössä Texasin yliopiston (Austin) kanssa,0,1,0.0
+Lapin kansankorkeakoulu,0,1,0.0
+Mustialan maanviljelysopisto,0,1,0.0
+San Francisco State University,0,1,0.0
+"Vassar College, USA",0,1,0.0
+Aalto-yliopisto,0,1,0.0
+Taideyliopiston Sibelius-Akatemia,0,1,0.0
+Ulkoasiainministeriö,0,1,0.0
+Rovaniemen yhteislyseo,0,1,0.0
+"École spéciale militaire, Saint Cyr, Ranska",0,1,0.0
+ammattiyhdistysopisto Kiljava,0,1,0.0
+Pieksämäen kauppaoppilaitos,0,1,0.0
+"Länsi-Pohjan ammattikoulu, Tornio",0,1,0.0
+Nikkarilan metsäopisto,0,1,0.0
+Helsingin teknillinen oppilaitos,0,1,0.0
+Sähköteknillinen koulu,0,1,0.0
+Iso Kirja -opisto,0,1,0.0
+"Laanilan Lukio, Oulu",0,1,0.0
+Tikkurilan yhteiskoulu,0,1,0.0
+Myynti- ja mainoskoulu,0,1,0.0
+Nervanderinkadun yhteiskoulu,0,1,0.0
+Ilmajoen yhteiskoulu,0,1,0.0
+Etelä-Kaarelan yhteiskoulu,0,1,0.0
+Jämsänkosken yhteiskoulu,0,1,0.0
+Ultuna,0,1,0.0
+Kuopion teknillinen koulu,0,1,0.0
+"Städtisches Technikum, Neustadt, Mecklenburg",0,1,0.0
+Etelä-Tapiolan lukio,0,1,0.0
+HTT,0,1,0.0
+Varkauden ammattioppilaitos,0,1,0.0
+Tampereen poliisikoulu,0,1,0.0
+"Syracuse University, USA",0,1,0.0
+Äänekosken yhteiskoulu,0,1,0.0
+Helsingin teollisuuskoulu,0,1,0.0
+Jämsän yhteiskoulu,0,1,0.0
+Tampereen sairaanhoito-opisto,0,1,0.0
+Tampereen yliopiston täydennyskoulutus,0,1,0.0
+Valkeakosken lukio,0,1,0.0
+"Järvenpään kotitalousopettajaopisto, puutarhalinja",0,1,0.0
+Pieksämäen yhteiskoulu,0,1,0.0
+Inkeri,0,1,0.0
+Sortavalan seminaarin mallikoulu,0,1,0.0
+Keski-Suomen opisto,0,1,0.0
+Helsingin tekninen opisto,0,1,0.0
+Helsingin Sanomain toimittajakoulu,0,1,0.0
+Mäntsälän maatalous- ja puutarhaoppilaitos,0,1,0.0
+Helsingin teknillinen opisto,0,1,0.0
+"Tampereen yliopisto, Hämeenlinnan opettajankoulutuslaitos",0,1,0.0
+Rajamäen lukio,0,1,0.0
+Kuopion pelastusopisto,0,1,0.0
+MJK-instituutti,0,1,0.0
+"Helsingin yliopisto, Svenska social- och kommunalhögskolan",0,1,0.0
+Rakennustekniikan opisto Helsinki,0,1,0.0
+F. E. Sillanpään lukio,0,1,0.0
+Joint Force Training Centre,0,1,0.0
+"Bethel College & Seminary, St. Paul, Minnesota",0,1,0.0
+"Carson, Pirie & Scott Co, USA",0,1,0.0
+Tikkurilan ammattioppilaitos,0,1,0.0
+Koivikon maatalousopisto,0,1,0.0
+Turun iltalukio,0,1,0.0
+"Nääsin veistonopettajaseminaari, Ruotsi",0,1,0.0
+Loimaan maatalousoppilaitos,0,1,0.0
+Oulun seudun ammattikorkeakoulu,0,1,0.0
+Herbert Berghof Acting Studio,0,1,0.0
+Porin ammattikoulu,0,1,0.0
+FIBA Management Programme 2018,0,1,0.0
+Pohjois-Karjalan ammattiopisto,0,1,0.0
+konerakennusosasto,0,1,0.0
+"Suomi College, USA",0,1,0.0
+Turun kauppakorkeakoulu/Turun yliopisto,0,1,0.0
+Välimäen koulu,0,1,0.0
+Koivukylän lukio,0,1,0.0
+(Ruotsi),0,1,0.0
+Kauppainstituutti,0,1,0.0
+Joensuun yhteiskoulu,0,1,0.0
+Itä-Suomen Liikuntaopisto,0,1,0.0
+Kuopion kauppaoppilaitos,0,1,0.0
+Porin sosiaalialan oppilaitos,0,1,0.0
+Tampereen Rudolf Steiner -koulu,0,1,0.0
+Porin Riihikedon lukio,0,1,0.0
+Vasa svenska samskola,0,1,0.0
+Kankaanpään yhteislyseo,0,1,0.0
+Taideteollisuuskoulu,0,1,0.0
+"Oulun seudun ammattikorkeakoulu, Ammatillinen opettajakorkeakoulu",0,1,0.0
+Karlsruhen teknillinen korkeakoulu,0,1,0.0
+Genèvekoulu,0,1,0.0
+Kouvolan yhteislyseo,0,1,0.0
+Therapeia-säätiö,0,1,0.0
+Rautatieopisto,0,1,0.0
+Mikkelin lyseo,0,1,0.0
+Vähittäiskauppiasopisto,0,1,0.0
+Laurea-ammattikorkeakoulu,0,1,0.0
+Vaasan ammattikoulu,0,1,0.0
+Rovaniemen hovioikeus,0,1,0.0
+Lammin lukio,0,1,0.0
+"Ruotsi, Suomi, Tanska",0,1,0.0
+Helsingin teknillinen koulu,0,1,0.0
+Fintra,0,1,0.0
+Viherlaakson yhteiskoulu,0,1,0.0
+Boston,0,1,0.0
+Tukholman betelseminaari,0,1,0.0
+Loimaan yhteiskoulu,0,1,0.0
+Joutsenon opisto,0,1,0.0
+Porin teknillinen opisto,0,1,0.0
+Lahden Yhteiskoulun lukion aikuislinja,0,1,0.0
+Satakunnan ammattikorkeakoulu,0,1,0.0
+Lahden sosiaalialan oppilaitos,0,1,0.0
+Humanistinen ammattikorkeakoulu & Metropolia,0,1,0.0
+Tampereen Yliopiston täydennyskoulutuskeskus,0,1,0.0
+Tammelan metsäoppilaitos,0,1,0.0
+"Lenin-opisto, Moskova",0,1,0.0
+Konneveden kunnan keskuskoulu,0,1,0.0
+Ikaalisten kauppaoppilaitos,0,1,0.0
+"Hospital Enfance Malade, Pariisi",0,1,0.0
+"Helsingin yliopisto, avoin yliopisto",0,1,0.0
+Kullaa Metsäoppilaitos,0,1,0.0
+University of Southern California,0,1,0.0
+Hämeen Ammattikorkeakoulu,0,1,0.0
+"Psyko-Team, Helsinki",0,1,0.0
+"University of Michigan, USA",0,1,0.0
+Viipurin merikoulusta,0,1,0.0
+"(Ruotsi, Tanska, Saksan liittotasavalta, Hollanti ja Neuvostoliitto)",0,1,0.0
+Tampereen Yliopisto,0,1,0.0
+Kokkolan kauppaoppilaitos,0,1,0.0
+Metodistisen episkopaalisen kirkon pappisseminaari,0,1,0.0
+Nya svenska läroverket,0,1,0.0
+Kymin osakeyhtiön valmistava ammattikoulu,0,1,0.0
+Valtion poliisiopisto,0,1,0.0
+Lahti,0,1,0.0
+Kallion lukio,0,1,0.0
+Oxfordin yliopisto,0,1,0.0
+Esedu,0,1,0.0
+Tampereen aikuiskoulutuskeskus,0,1,0.0
+"USC, Los Angeles",0,1,0.0
+Raision lukio,0,1,0.0
+Porvoon kauppaoppilaitos,0,1,0.0
+Saksa,0,1,0.0
+"Duluth, USA",0,1,0.0
+Raamattuopisto,0,1,0.0
+Seinäjoen sairaanhoitajakoulu,0,1,0.0
+Outokummun yhteiskoulu,0,1,0.0
+"Pohjois-Pohjanmaan kesäyliopisto, Ylivieska",0,1,0.0
+Linnanpellon lukio,0,1,0.0
+Loimaan Ammatti-Instituutti,0,1,0.0
+Suonenjoen maamieskoulu,0,1,0.0
+Lappeenrannan teknillinen oppilaitos (opisto),0,1,0.0
+Mikkelin liiketalouden instituutti,0,1,0.0
+Pariisin XII yliopisto,0,1,0.0
+Northumbria University,0,1,0.0
+Wärtsilän ammattioppilaitos,0,1,0.0
+Suomen kaupunkiliitto,0,1,0.0
+"Nuorisoliiton keskuskoulu VLKSM, Neuvostoliitto",0,1,0.0
+Kuusaan lukio,0,1,0.0
+Tapiolan yhteiskoulu,0,1,0.0
+Riihimäen kauppaoppilaitos,0,1,0.0
+Pyhärannan kotipuutarhakoulu,0,1,0.0
+"Kivistön lukio, Seinäjoki",0,1,0.0
+Leningradin 1. lääketieteellinen instituutti,0,1,0.0
+Adulta,0,1,0.0
+Tampereen lyseon lukio,0,1,0.0
+Veturinkuljettajakurssi,0,1,0.0
+Pohjois-Karjalan ammattikorkeakoulu,0,1,0.0
+"Adams State College, USA",0,1,0.0
+"Vähemmistökansallisuuksien yliopisto, Neuvostoliitto",0,1,0.0
+"Karjalan puoluekoulu, Petroskoi",0,1,0.0
+Hanken School of Economics,0,1,0.0
+Ahlmanin maanviljelijäopisto,0,1,0.0
+Vuohengin lukion iltalinja,0,1,0.0
+Teuvan yhteislukio,0,1,0.0
+Pellon lukio,0,1,0.0
+Urjalan lukio,0,1,0.0
+Lapuan lukio,0,1,0.0
+Kurikan ammattikoulu,0,1,0.0
+sos.dem. puolueopisto,0,1,0.0
+Päijät-Hämeen ammattioppilaitos,0,1,0.0
+kutomaopisto,0,1,0.0
+Savonia AMK,0,1,0.0
+Tampereen Aikuiskoulutuskeskus,0,1,0.0
+Valtion kengityskoulu,0,1,0.0
+Porin tyttölyseo,0,1,0.0
+Widener University,0,1,0.0
+Paltamon lukio,0,1,0.0
+Kiljavan kansankorkeakoulu,0,1,0.0
+"Imperial College of Science and Technology, London, U.K.",0,1,0.0
+Pitkärannan yhteiskoulu,0,1,0.0
+Helsinki,0,1,0.0
+"École supérieure de guerre, Pariisi",0,1,0.0
+Juuan lukio,0,1,0.0
+Oulun Suomalaisen Yhteiskoulun lukio,0,1,0.0
+HAMK,0,1,0.0
+"Kannaksen yhteislyseo, Lahti",0,1,0.0
+Hyria Koulutus Oy,0,1,0.0
+Koivikon maatalousoppilaitos,0,1,0.0
+"Taideyhdistyksen piirustuskoulu, Turku",0,1,0.0
+Vöyrin sotakoulu,0,1,0.0
+SOK,0,1,0.0
+Lappeenrannan teknillinen koulu,0,1,0.0
+Espoo,0,1,0.0
+Helsingin IV terveydenhoito-oppilaitos,0,1,0.0
+Jyväskylän kauppaoppilaitos,0,1,0.0
+Diakonia-Ammattikorkeakoulu Pieksämäen yksikkö,0,1,0.0
+FCG Koulutus Oy,0,1,0.0
+Kaol,0,1,0.0
+Alajärven lukio,0,1,0.0
+Lahden teknillinen opisto,0,1,0.0
+Berliini,0,1,0.0
+Riihimäen tyttölyseo,0,1,0.0
+Pohjois-Karjalan sairaanhoito-oppilaitos,0,1,0.0
+Ivalon lukio,0,1,0.0
+Taavetin lukio,0,1,0.0
+Pirkanmaan sairaanhoito-oppilaitos,0,1,0.0
+Jaakkiman kristillinen opisto,0,1,0.0
+Mikkelin yhteiskoulu,0,1,0.0
+"Ernst-Moritz-Arndt Universität, Greifswald, DDR",0,1,0.0
+"Tornio, Oulu",0,1,0.0
+Tampereen teknillinen oppilaitos,0,1,0.0
+Sveitsi,0,1,0.0
+Lähetyskoulu,0,1,0.0
+Imatran yhteislyseo,0,1,0.0
+"Kungliga tekniska högskolan, Tukholma",0,1,0.0
+Kauppakamari,0,1,0.0
+Hyvinkään maaseutuopisto,0,1,0.0
+Seppälän maatalouskoulu,0,1,0.0
+Vihdin yhteiskoulun lukio,0,1,0.0
+Tampereen ammattikurssikeskus,0,1,0.0
+Eläinlääketieteellinen korkeakoulu (Hki),0,1,0.0
+Helsingin lukkari- ja urkurikoulu,0,1,0.0
+University of Denver,0,1,0.0

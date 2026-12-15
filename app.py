@@ -4,6 +4,11 @@ import pandas as pd
 import streamlit as st
 
 DB_PATH = Path("data/eduskunta.duckdb")
+PUBLISHED_DIR = Path("data/published")
+PUBLISHED_TABLES = [
+    "mart_education_by_party_season",
+    "mart_minister_schools",
+]
 
 MAJOR_PARTIES = [
     "Kokoomus",
@@ -34,10 +39,26 @@ st.set_page_config(
 )
 
 
+def has_data_source() -> bool:
+    """Return True if either local DuckDB or published CSV marts exist."""
+    if DB_PATH.exists():
+        return True
+    return all((PUBLISHED_DIR / f"{t}.csv").exists() for t in PUBLISHED_TABLES)
+
+
 @st.cache_data(ttl=300)
 def query_df(sql: str, params: list | None = None) -> pd.DataFrame:
-    """Run a read-only SQL query against DuckDB marts.* and return a DataFrame."""
-    con = duckdb.connect(str(DB_PATH), read_only=True)
+    """Run a read-only SQL query against DuckDB marts.* (or published CSV fallback)."""
+    if DB_PATH.exists():
+        con = duckdb.connect(str(DB_PATH), read_only=True)
+    else:
+        con = duckdb.connect(":memory:")
+        con.execute("CREATE SCHEMA marts")
+        for table in PUBLISHED_TABLES:
+            csv_path = PUBLISHED_DIR / f"{table}.csv"
+            con.execute(
+                f"CREATE VIEW marts.{table} AS SELECT * FROM read_csv_auto('{csv_path}')"
+            )
     try:
         if params:
             return con.execute(sql, params).df()
@@ -46,10 +67,10 @@ def query_df(sql: str, params: list | None = None) -> pd.DataFrame:
         con.close()
 
 
-if not DB_PATH.exists():
+if not has_data_source():
     st.error(
-        f"Tietokantaa `{DB_PATH}` ei löytynyt. Aja ensin koko putki:\n\n"
-        "`python src/run_pipeline.py`",
+        f"Tietokantaa `{DB_PATH}` tai julkaistuja mart-tiedostoja ei löytynyt. "
+        "Aja ensin koko putki:\n\n`python src/run_pipeline.py`",
         title="Tietokanta puuttuu",
     )
     st.stop()
