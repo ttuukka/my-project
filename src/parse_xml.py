@@ -1,7 +1,7 @@
-from pathlib import Path
-import json
-import xml.etree.ElementTree as ET
 import csv
+import json
+from pathlib import Path
+import xml.etree.ElementTree as ET
 
 INPUT_PATH = Path("data/raw/members_of_parliament.json")
 OUTPUT_DIR = Path("data/processed")
@@ -15,52 +15,55 @@ def clean_text(value: str | None) -> str | None:
     return cleaned if cleaned != "" else None
 
 
+def get_text(element: ET.Element, path: str) -> str | None:
+    """Find an XML tag and return trimmed text, or None if empty/missing."""
+    return clean_text(element.findtext(path))
+
+
 def get_finnish_party(root: ET.Element) -> str | None:
     """Return the current Finnish parliamentary group, or most recent past one."""
-    current = clean_text(root.findtext("Eduskuntaryhmat/NykyinenEduskuntaryhma/Nimi"))
+    current = get_text(root, "Eduskuntaryhmat/NykyinenEduskuntaryhma/Nimi")
     if current is not None:
         return current
 
     past_groups = []
     for item in root.findall("Eduskuntaryhmat/EdellisetEduskuntaryhmat/Eduskuntaryhma"):
-        name = clean_text(item.findtext("Nimi"))
+        name = get_text(item, "Nimi")
         if name is not None:
             past_groups.append(name)
 
     return past_groups[-1] if past_groups else None
 
 
-def parse_mp_profile(mp: dict) -> dict:
+def parse_mp_profile(mp: dict, root: ET.Element) -> dict:
     """Extract 1 clean profile row (dict) for a single MP."""
-    root = ET.fromstring(mp["XmlDataFi"])
     return {
         "person_id": int(mp["personId"]),
         "first_name": clean_text(mp["firstname"]),
         "last_name": clean_text(mp["lastname"]),
         "party": get_finnish_party(root),
         "is_active": mp["party"] != "",
-        "birth_year": clean_text(root.findtext("SyntymaPvm")),
-        "gender": clean_text(root.findtext("SukuPuoliKoodi")),
-        "profession": clean_text(root.findtext("Ammatti")),
-        "birth_place": clean_text(root.findtext("SyntymaPaikka")),
+        "birth_year": get_text(root, "SyntymaPvm"),
+        "gender": get_text(root, "SukuPuoliKoodi"),
+        "profession": get_text(root, "Ammatti"),
+        "birth_place": get_text(root, "SyntymaPaikka"),
     }
 
 
-def parse_disclosures(mp: dict) -> list[dict]:
+def parse_disclosures(person_id: int, root: ET.Element) -> list[dict]:
     """Extract all non-empty Sidonnaisuudet rows for a single MP."""
-    root = ET.fromstring(mp["XmlDataFi"])
     rows = []
 
     for item in root.findall("Sidonnaisuudet/Sidonnaisuus"):
-        detail = clean_text(item.findtext("Sidonta"))
+        detail = get_text(item, "Sidonta")
         if detail is None:
             continue
 
         rows.append(
             {
-                "person_id": int(mp["personId"]),
-                "category": clean_text(item.findtext("RyhmaOtsikko")),
-                "title": clean_text(item.findtext("Otsikko")),
+                "person_id": person_id,
+                "category": get_text(item, "RyhmaOtsikko"),
+                "title": get_text(item, "Otsikko"),
                 "detail": detail,
             }
         )
@@ -68,23 +71,22 @@ def parse_disclosures(mp: dict) -> list[dict]:
     return rows
 
 
-def parse_ministers(mp: dict) -> list[dict]:
-
-    root = ET.fromstring(mp["XmlDataFi"])
+def parse_ministers(person_id: int, root: ET.Element) -> list[dict]:
+    """Extract all cabinet minister appointment rows for a single MP."""
     rows = []
 
     for item in root.findall("ValtioneuvostonJasenyydet/Jasenyys"):
-        role = clean_text(item.findtext("Nimi"))
+        role = get_text(item, "Nimi")
         if role is None:
             continue
 
         rows.append(
             {
-                "person_id": int(mp["personId"]),
+                "person_id": person_id,
                 "role": role,
-                "cabinet": clean_text(item.findtext("Hallitus")),
-                "start_date": clean_text(item.findtext("AlkuPvm")),
-                "end_date": clean_text(item.findtext("LoppuPvm")),
+                "cabinet": get_text(item, "Hallitus"),
+                "start_date": get_text(item, "AlkuPvm"),
+                "end_date": get_text(item, "LoppuPvm"),
             }
         )
 
@@ -108,22 +110,27 @@ def save_csv(rows: list[dict], output_path: Path) -> None:
     print(f"Saved {len(rows)} rows to {output_path}")
 
 
-if __name__ == "__main__":
+def main() -> None:
+    """Load raw JSON, parse XML once per MP, and save 3 processed CSV tables."""
     with INPUT_PATH.open("r", encoding="utf-8") as f:
         raw_members = json.load(f)
 
-    all_disclosures = []
-    for mp in raw_members:
-        all_disclosures.extend(parse_disclosures(mp))
-
-    all_ministers = []
-    for mp in raw_members:
-        all_ministers.extend(parse_ministers(mp))
-
     mp_profiles = []
+    all_disclosures = []
+    all_ministers = []
+
     for mp in raw_members:
-        mp_profiles.append(parse_mp_profile(mp))
+        person_id = int(mp["personId"])
+        root = ET.fromstring(mp["XmlDataFi"])
+
+        mp_profiles.append(parse_mp_profile(mp, root))
+        all_disclosures.extend(parse_disclosures(person_id, root))
+        all_ministers.extend(parse_ministers(person_id, root))
 
     save_csv(mp_profiles, OUTPUT_DIR / "mps.csv")
     save_csv(all_disclosures, OUTPUT_DIR / "disclosures.csv")
     save_csv(all_ministers, OUTPUT_DIR / "ministers.csv")
+
+
+if __name__ == "__main__":
+    main()
