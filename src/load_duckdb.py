@@ -3,7 +3,7 @@ import duckdb
 
 DB_PATH = Path("data/eduskunta.duckdb")
 CSV_DIR = Path("data/processed")
-TABLES = ["mps", "disclosures", "ministers", "committees"]
+TABLES = ["mps", "disclosures", "ministers", "committees", "education", "terms"]
 
 
 def load_raw_tables(con: duckdb.DuckDBPyConnection) -> None:

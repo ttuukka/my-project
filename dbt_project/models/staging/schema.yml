@@ -71,3 +71,34 @@ models:
       - name: is_current
         tests:
           - not_null
+
+  - name: stg_education
+    description: "Cleaned MP education records classified into Finnish education levels."
+    columns:
+      - name: person_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_mps')
+                field: person_id
+      - name: education_rank
+        tests:
+          - not_null
+      - name: education_level
+        tests:
+          - not_null
+
+  - name: stg_terms
+    description: "Cleaned parliamentary term start/end dates per MP."
+    columns:
+      - name: person_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_mps')
+                field: person_id
+      - name: start_year
+        tests:
+          - not_null

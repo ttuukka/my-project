@@ -161,6 +161,50 @@ def parse_committees(person_id: int, root: ET.Element) -> list[dict]:
     return rows
 
 
+def parse_education(person_id: int, root: ET.Element) -> list[dict]:
+    """Extract all education/degree rows (Koulutukset) for a single MP."""
+    rows = []
+
+    for item in root.findall("Koulutukset/Koulutus"):
+        degree = get_text(item, "Nimi")
+        school = get_text(item, "Oppilaitos")
+        year = get_text(item, "Vuosi")
+        if degree is None and school is None:
+            continue
+
+        rows.append(
+            {
+                "person_id": person_id,
+                "degree": degree,
+                "school": school,
+                "year": year,
+            }
+        )
+
+    return rows
+
+
+def parse_terms(person_id: int, root: ET.Element) -> list[dict]:
+    """Extract parliamentary term start/end dates (Edustajatoimet) for a single MP."""
+    rows = []
+
+    for item in root.findall("Edustajatoimet/Edustajatoimi"):
+        start_date = get_text(item, "AlkuPvm")
+        end_date = get_text(item, "LoppuPvm")
+        if start_date is None and end_date is None:
+            continue
+
+        rows.append(
+            {
+                "person_id": person_id,
+                "start_date": start_date,
+                "end_date": end_date,
+            }
+        )
+
+    return rows
+
+
 def save_csv(rows: list[dict], output_path: Path) -> None:
     """Save a list of dicts to a UTF-8 CSV file."""
     if not rows:
@@ -187,6 +231,8 @@ def main() -> None:
     all_disclosures = []
     all_ministers = []
     all_committees = []
+    all_education = []
+    all_terms = []
 
     for mp in raw_members:
         person_id = int(mp["personId"])
@@ -196,11 +242,15 @@ def main() -> None:
         all_disclosures.extend(parse_disclosures(person_id, root))
         all_ministers.extend(parse_ministers(person_id, root))
         all_committees.extend(parse_committees(person_id, root))
+        all_education.extend(parse_education(person_id, root))
+        all_terms.extend(parse_terms(person_id, root))
 
     save_csv(mp_profiles, OUTPUT_DIR / "mps.csv")
     save_csv(all_disclosures, OUTPUT_DIR / "disclosures.csv")
     save_csv(all_ministers, OUTPUT_DIR / "ministers.csv")
     save_csv(all_committees, OUTPUT_DIR / "committees.csv")
+    save_csv(all_education, OUTPUT_DIR / "education.csv")
+    save_csv(all_terms, OUTPUT_DIR / "terms.csv")
 
 
 if __name__ == "__main__":

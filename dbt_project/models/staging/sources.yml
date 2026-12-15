@@ -8,3 +8,5 @@ sources:
       - name: disclosures
       - name: ministers
       - name: committees
+      - name: education
+      - name: terms

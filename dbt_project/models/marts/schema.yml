@@ -76,3 +76,67 @@ models:
       - name: active_mps
         tests:
           - not_null
+
+  - name: mart_education_by_party_season
+    description: "Education shares by parliamentary election season (vaalikausi) for the 8 major Finnish parties."
+    columns:
+      - name: season_label
+        tests:
+          - not_null
+      - name: party
+        tests:
+          - not_null
+      - name: mp_count
+        tests:
+          - not_null
+
+  - name: fct_education
+    description: "Fact table of MP degrees and schools joined with MP profile and minister flags."
+    columns:
+      - name: person_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_mps')
+                field: person_id
+      - name: education_level
+        tests:
+          - not_null
+
+  - name: mart_education_by_party_decade
+    description: "MP education levels over time by decade and parliamentary group."
+    columns:
+      - name: decade
+        tests:
+          - not_null
+      - name: party
+        tests:
+          - not_null
+      - name: mp_count
+        tests:
+          - not_null
+
+  - name: mart_minister_schools
+    description: "Schools ranked by distinct number of Finnish cabinet ministers."
+    columns:
+      - name: school
+        tests:
+          - unique
+          - not_null
+      - name: minister_count
+        tests:
+          - not_null
+
+  - name: mart_party_education
+    description: "Most and least educated parliamentary groups (all-time and current MPs)."
+    columns:
+      - name: scope
+        tests:
+          - not_null
+      - name: party
+        tests:
+          - not_null
+      - name: mp_count
+        tests:
+          - not_null
