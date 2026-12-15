@@ -35,7 +35,13 @@ def main() -> None:
     parser.add_argument(
         "--skip-extract",
         action="store_true",
-        help="Skip API download and reuse existing data/raw/members_of_parliament.json.",
+        help="Skip API download and reuse existing raw JSON.",
+    )
+    parser.add_argument(
+        "--input",
+        type=str,
+        default=None,
+        help="Optional path to a raw members JSON file (e.g. CI fixture).",
     )
     args = parser.parse_args()
 
@@ -48,9 +54,13 @@ def main() -> None:
     else:
         logger.info("SKIP:  1. Extract (--skip-extract enabled)")
 
+    parse_cmd = [python, "src/parse_xml.py"]
+    if args.input:
+        parse_cmd.extend(["--input", args.input])
+
     steps.extend(
         [
-            ("2. Parse XML -> CSVs", [python, "src/parse_xml.py"]),
+            ("2. Parse XML -> CSVs", parse_cmd),
             ("3. Load CSVs -> DuckDB raw.*", [python, "src/load_duckdb.py"]),
             (
                 "4. dbt build (staging + marts + tests)",

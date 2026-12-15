@@ -5,6 +5,10 @@ import requests
 
 URL = "https://avoindata.eduskunta.fi/api/v1/tables/MemberOfParliament/rows"
 OUTPUT_PATH = Path("data/raw/members_of_parliament.json")
+HEADERS = {
+    "Accept": "application/json",
+    "User-Agent": "eduskunta-elt-pipeline/1.0 (+https://github.com/ttuukka/my-project)",
+}
 
 
 def fetch_page(session: requests.Session, page: int, per_page: int = 100) -> dict:
@@ -26,6 +30,7 @@ def fetch_all_members(per_page: int = 100, max_pages: int | None = None) -> list
     page = 0
 
     with requests.Session() as session:
+        session.headers.update(HEADERS)
         while True:
             payload = fetch_page(session, page=page, per_page=per_page)
 

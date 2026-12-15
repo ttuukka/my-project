@@ -1,3 +1,4 @@
+import argparse
 import csv
 import json
 from pathlib import Path
@@ -222,9 +223,9 @@ def save_csv(rows: list[dict], output_path: Path) -> None:
     print(f"Saved {len(rows)} rows to {output_path}")
 
 
-def main() -> None:
+def main(input_path: Path = INPUT_PATH) -> None:
     """Load raw JSON, parse XML once per MP, and save processed CSV tables."""
-    with INPUT_PATH.open("r", encoding="utf-8") as f:
+    with input_path.open("r", encoding="utf-8") as f:
         raw_members = json.load(f)
 
     mp_profiles = []
@@ -254,4 +255,12 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser(description="Parse Eduskunta MP XML into CSVs.")
+    parser.add_argument(
+        "--input",
+        type=Path,
+        default=INPUT_PATH,
+        help="Path to raw members JSON file.",
+    )
+    args = parser.parse_args()
+    main(args.input)
