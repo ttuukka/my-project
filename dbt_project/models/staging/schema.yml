@@ -1,0 +1,73 @@
+version: 2
+
+models:
+  - name: stg_mps
+    description: "Cleaned MP profile records with Finnish parliamentary group names."
+    columns:
+      - name: person_id
+        tests:
+          - unique
+          - not_null
+      - name: full_name
+        tests:
+          - not_null
+      - name: party
+        tests:
+          - not_null
+      - name: constituency
+        tests:
+          - not_null
+      - name: is_active
+        tests:
+          - not_null
+
+  - name: stg_disclosures
+    description: "Cleaned MP financial disclosures (Sidonnaisuudet) with Finnish category groups."
+    columns:
+      - name: person_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_mps')
+                field: person_id
+      - name: category_group
+        tests:
+          - not_null
+      - name: has_disclosure
+        tests:
+          - not_null
+
+  - name: stg_ministers
+    description: "Cleaned cabinet minister appointments with parsed dates and years."
+    columns:
+      - name: person_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_mps')
+                field: person_id
+      - name: role
+        tests:
+          - not_null
+
+  - name: stg_committees
+    description: "Cleaned current and past parliamentary committee/body memberships."
+    columns:
+      - name: person_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_mps')
+                field: person_id
+      - name: committee_name
+        tests:
+          - not_null
+      - name: is_committee
+        tests:
+          - not_null
+      - name: is_current
+        tests:
+          - not_null

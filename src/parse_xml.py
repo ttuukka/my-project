@@ -35,6 +35,21 @@ def get_finnish_party(root: ET.Element) -> str | None:
     return past_groups[-1] if past_groups else None
 
 
+def get_constituency(root: ET.Element) -> str | None:
+    """Return the current constituency (vaalipiiri), or most recent past one."""
+    current = get_text(root, "Vaalipiirit/NykyinenVaalipiiri/Nimi")
+    if current is not None:
+        return current
+
+    past_constituencies = []
+    for item in root.findall("Vaalipiirit/EdellisetVaalipiirit/VaaliPiiri"):
+        name = get_text(item, "Nimi")
+        if name is not None:
+            past_constituencies.append(name)
+
+    return past_constituencies[-1] if past_constituencies else None
+
+
 def parse_mp_profile(mp: dict, root: ET.Element) -> dict:
     """Extract 1 clean profile row (dict) for a single MP."""
     return {
@@ -42,6 +57,7 @@ def parse_mp_profile(mp: dict, root: ET.Element) -> dict:
         "first_name": clean_text(mp["firstname"]),
         "last_name": clean_text(mp["lastname"]),
         "party": get_finnish_party(root),
+        "constituency": get_constituency(root),
         "is_active": mp["party"] != "",
         "birth_year": get_text(root, "SyntymaPvm"),
         "gender": get_text(root, "SukuPuoliKoodi"),
@@ -93,6 +109,58 @@ def parse_ministers(person_id: int, root: ET.Element) -> list[dict]:
     return rows
 
 
+def parse_committees(person_id: int, root: ET.Element) -> list[dict]:
+    """Extract current and past committee/body membership rows for a single MP."""
+    rows = []
+    sections = [
+        ("NykyisetToimielinjasenyydet/Toimielin", True),
+        ("AiemmatToimielinjasenyydet/Toimielin", False),
+    ]
+
+    for path, is_current in sections:
+        for body in root.findall(path):
+            committee_name = get_text(body, "Nimi")
+            if committee_name is None:
+                continue
+
+            committee_code = get_text(body, "Tunnus")
+            is_committee = body.attrib.get("OnkoValiokunta") == "true"
+            memberships = body.findall("Jasenyys")
+
+            if not memberships:
+                rows.append(
+                    {
+                        "person_id": person_id,
+                        "committee_name": committee_name,
+                        "committee_code": committee_code,
+                        "is_committee": is_committee,
+                        "role": None,
+                        "start_date": None,
+                        "end_date": None,
+                        "period": None,
+                        "is_current": is_current,
+                    }
+                )
+                continue
+
+            for membership in memberships:
+                rows.append(
+                    {
+                        "person_id": person_id,
+                        "committee_name": committee_name,
+                        "committee_code": committee_code,
+                        "is_committee": is_committee,
+                        "role": get_text(membership, "Rooli"),
+                        "start_date": get_text(membership, "AlkuPvm"),
+                        "end_date": get_text(membership, "LoppuPvm"),
+                        "period": get_text(membership, "AikaJakso"),
+                        "is_current": is_current,
+                    }
+                )
+
+    return rows
+
+
 def save_csv(rows: list[dict], output_path: Path) -> None:
     """Save a list of dicts to a UTF-8 CSV file."""
     if not rows:
@@ -111,13 +179,14 @@ def save_csv(rows: list[dict], output_path: Path) -> None:
 
 
 def main() -> None:
-    """Load raw JSON, parse XML once per MP, and save 3 processed CSV tables."""
+    """Load raw JSON, parse XML once per MP, and save processed CSV tables."""
     with INPUT_PATH.open("r", encoding="utf-8") as f:
         raw_members = json.load(f)
 
     mp_profiles = []
     all_disclosures = []
     all_ministers = []
+    all_committees = []
 
     for mp in raw_members:
         person_id = int(mp["personId"])
@@ -126,10 +195,12 @@ def main() -> None:
         mp_profiles.append(parse_mp_profile(mp, root))
         all_disclosures.extend(parse_disclosures(person_id, root))
         all_ministers.extend(parse_ministers(person_id, root))
+        all_committees.extend(parse_committees(person_id, root))
 
     save_csv(mp_profiles, OUTPUT_DIR / "mps.csv")
     save_csv(all_disclosures, OUTPUT_DIR / "disclosures.csv")
     save_csv(all_ministers, OUTPUT_DIR / "ministers.csv")
+    save_csv(all_committees, OUTPUT_DIR / "committees.csv")
 
 
 if __name__ == "__main__":

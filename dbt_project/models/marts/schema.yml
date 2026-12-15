@@ -1,0 +1,78 @@
+version: 2
+
+models:
+  - name: dim_mps
+    description: "MP dimension table (1 row per MP) enriched with disclosure and minister counts."
+    columns:
+      - name: person_id
+        tests:
+          - unique
+          - not_null
+      - name: disclosure_count
+        tests:
+          - not_null
+      - name: minister_role_count
+        tests:
+          - not_null
+      - name: current_committee_count
+        tests:
+          - not_null
+      - name: constituency
+        tests:
+          - not_null
+
+  - name: fct_disclosures
+    description: "Fact table of real (non-empty) MP financial disclosures joined with MP attributes."
+    columns:
+      - name: person_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_mps')
+                field: person_id
+      - name: disclosure_detail
+        tests:
+          - not_null
+
+  - name: fct_ministers
+    description: "Fact table of cabinet minister appointments joined with MP attributes."
+    columns:
+      - name: person_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_mps')
+                field: person_id
+      - name: role
+        tests:
+          - not_null
+
+  - name: fct_committees
+    description: "Fact table of current and past committee memberships joined with MP attributes."
+    columns:
+      - name: person_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_mps')
+                field: person_id
+      - name: committee_name
+        tests:
+          - not_null
+      - name: is_current
+        tests:
+          - not_null
+
+  - name: mart_party_disclosures
+    description: "Active MP disclosure summary aggregated by Finnish parliamentary group."
+    columns:
+      - name: party
+        tests:
+          - unique
+          - not_null
+      - name: active_mps
+        tests:
+          - not_null

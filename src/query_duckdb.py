@@ -3,43 +3,64 @@ import duckdb
 
 DB_PATH = Path("data/eduskunta.duckdb")
 
-con = duckdb.connect(str(DB_PATH), read_only=True)
 
-query = """
-SELECT
-    m.first_name,
-    m.last_name,
-    m.party,
-    COUNT(*) AS disclosure_count
-FROM mps AS m
-INNER JOIN disclosures AS d
-    ON m.person_id = d.person_id
-WHERE d.detail NOT LIKE 'Ei ilmoitettavia%'
-GROUP BY m.person_id, m.first_name, m.last_name, m.party
-ORDER BY disclosure_count DESC
-LIMIT 10
-"""
-print("mps disclosures")
-rows = con.execute(query).fetchall()
-for row in rows:
-    print(row)
+def run_query(con: duckdb.DuckDBPyConnection, title: str, query: str) -> None:
+    """Execute a SQL query and print its rows under a heading."""
+    print(f"\n=== {title} ===")
+    for row in con.execute(query).fetchall():
+        print(row)
 
-query2 = """
-SELECT
-    mp.first_name,
-    mp.last_name,
-    mp.party,
-    COUNT(*) AS minister_roles 
-FROM mps AS mp
-INNER JOIN ministers AS mi
-    ON mp.person_id = mi.person_id
-GROUP BY mp.person_id, mp.first_name, mp.last_name, mp.party
-ORDER BY count(*) DESC
-LIMIT 10
-"""
-print("ministers")
-rows = con.execute(query2).fetchall()
-for row in rows:
-    print(row)
 
-con.close()
+def main() -> None:
+    """Run example analytical queries against the dbt marts schema."""
+    con = duckdb.connect(str(DB_PATH), read_only=True)
+    try:
+        run_query(
+            con,
+            "Sidonnaisuudet eduskuntaryhmittäin (nykyiset kansanedustajat)",
+            """
+            SELECT *
+            FROM marts.mart_party_disclosures
+            """,
+        )
+
+        run_query(
+            con,
+            "Top 10 kansanedustajaa todellisten sidonnaisuuksien määrän mukaan",
+            """
+            SELECT full_name, party, disclosure_count
+            FROM marts.dim_mps
+            WHERE is_active
+            ORDER BY disclosure_count DESC
+            LIMIT 10
+            """,
+        )
+
+        run_query(
+            con,
+            "Pauli Kiurun sidonnaisuudet kategorioittain",
+            """
+            SELECT category_group, COUNT(*) AS item_count
+            FROM marts.fct_disclosures
+            WHERE full_name = 'Pauli Kiuru'
+            GROUP BY category_group
+            ORDER BY item_count DESC
+            """,
+        )
+
+        run_query(
+            con,
+            "Top 10 kansanedustajaa ministerinimitysten määrän mukaan",
+            """
+            SELECT full_name, party, minister_role_count
+            FROM marts.dim_mps
+            ORDER BY minister_role_count DESC
+            LIMIT 10
+            """,
+        )
+    finally:
+        con.close()
+
+
+if __name__ == "__main__":
+    main()
